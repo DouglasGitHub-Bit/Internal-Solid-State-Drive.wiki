@@ -17,7 +17,7 @@
 1. Resistência: 500GB – 300TBW
 1. Garantia/suporte: Garantia limitada de 5 anos.
 1. [WD_Black SN750](https://shop.westerndigital.com/pt-br/products/internal-drives/wd-black-sn750-nvme-ssd#WDS500G3X0C)
-1. ![](https://c1.neweggimages.com/ProductImageCompressAll1280/20-250-109-04.jpg# )
+1. ![](https://m.media-amazon.com/images/I/71kSIf5afSL._AC_SS450_.jpg# )
 
 # _**SK hynix Gold P31 - 128-Layer NAND Flash - 500GB/1TB - R$650,00/1.100,00**_
 1. Formato: M.2, 22mm x 80mm (2280)
