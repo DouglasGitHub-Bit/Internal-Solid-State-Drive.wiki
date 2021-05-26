@@ -27,4 +27,4 @@
 1. Resistência: (500GB – 500TBW), (1TB - 750TBW)
 1. Garantia/suporte: Garantia limitada de 5 anos.
 1. [SK hynix Gold P31](https://www.tomshardware.com/reviews/sk-hynix-gold-p31-m2-nvme-ssd-review)
-1. ![](https://images-na.ssl-images-amazon.com/images/I/719VkrFQywL._AC_SL1500_.jpg# )
+1. ![](https://m.media-amazon.com/images/S/aplus-media/sc/7ea01c25-cc3b-4647-9ef0-7872e55765f4.__CR2,0,754,1507_PT0_SX150_V1___.png# )
